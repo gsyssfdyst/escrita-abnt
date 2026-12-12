@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Escrita ABNT · Editor acadêmico</title>
+    <meta
+      name="description"
+      content="Prepare relatórios técnicos e artigos científicos com prévia e exportação para Word. O texto fica no seu navegador."
+    />
+    <link rel="icon" href="marca.svg" />
+    <link rel="stylesheet" href="estilo.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <img width="36" height="36" alt="" src="marca.svg" />Escrita<span
+          >ABNT</span
+        >
+      </div>
+      <details id="arquivo">
+        <summary><i data-i="folder"></i>Arquivo<i data-i="down"></i></summary>
+        <div class="menu">
+          <button data-do="novo"><i data-i="plus"></i>Novo documento</button>
+          <button data-do="abrir">
+            <i data-i="open"></i>Abrir projeto JSON
+          </button>
+          <button data-do="salvar">
+            <i data-i="save"></i>Salvar projeto JSON
+          </button>
+          <hr />
+          <button data-do="exRel">
+            <i data-i="report"></i>Exemplo de relatório
+          </button>
+          <button data-do="exArt">
+            <i data-i="article"></i>Exemplo de artigo
+          </button>
+          <hr />
+          <button data-do="codex"><i data-i="code"></i>Usar com Codex</button>
+          <button data-do="ajuda"><i data-i="help"></i>Ajuda e normas</button>
+        </div>
+      </details>
+      <input hidden type="file" accept=".json,application/json" id="json" />
+      <span id="status" role="status"></span>
+      <button class="primary" id="word" data-do="word">
+        <i data-i="download"></i
+        ><span>Exportar <span class="wide">Word</span></span>
+      </button>
+    </header>
+    <div id="mobile">
+      <select id="steps" aria-label="Etapa do editor"></select
+      ><button data-do="trocar" id="switch"></button>
+    </div>
+    <main>
+      <aside>
+        <h2>Documento</h2>
+        <nav aria-label="Partes do documento" id="partes"></nav>
+        <h2>Ferramentas</h2>
+        <nav aria-label="Ferramentas" id="ferramentas"></nav>
+        <div class="foot">
+          <button data-do="ajuda"><i data-i="help"></i>Ajuda e normas</button>
+        </div>
+      </aside>
+      <section class="editor" aria-label="Editor">
+        <div class="form" id="editor"></div>
+      </section>
+      <section class="view" aria-label="Pré-visualização aproximada">
+        <div class="bar">
+          <span><i data-i="eye"></i>Prévia</span>
+          <div class="zoom">
+            <button data-do="menos" aria-label="Diminuir zoom">
+              <i data-i="minus"></i></button
+            ><button
+              data-do="ajustar"
+              id="zoom"
+              title="Ajustar à largura"
+            ></button
+            ><button data-do="mais" aria-label="Aumentar zoom">
+              <i data-i="plus"></i>
+            </button>
+          </div>
+          <button
+            id="expandir"
+            data-do="expandir"
+            aria-label="Ampliar prévia"
+          ></button>
+        </div>
+        <div class="scroll">
+          <div class="wrap"><div id="paper"></div></div>
+        </div>
+        <div class="pager">
+          <button aria-label="Parte anterior" data-do="ant">
+            <i data-i="left"></i></button
+          ><select id="parte" aria-label="Parte exibida na prévia"></select
+          ><button data-do="prox" aria-label="Próxima parte">
+            <i data-i="right"></i>
+          </button>
+        </div>
+      </section>
+    </main>
+    <dialog aria-labelledby="d-heading">
+      <div id="dialog"></div>
+      <button id="close" data-do="fechar" aria-label="Fechar">
+        <i data-i="x"></i>
+      </button>
+    </dialog>
+    <div role="status" id="toast" hidden></div>
+    <noscript>Ative o JavaScript para usar o editor.</noscript>
+  </body>
+</html>

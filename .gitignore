@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.docx
+*.pdf
+privado/
+.DS_Store
+.env*

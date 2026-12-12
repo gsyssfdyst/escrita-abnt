@@ -1,0 +1,26 @@
+{
+  "name": "escrita-abnt",
+  "description": "Editor local no navegador e gerador de relatórios e artigos Word",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs --serve",
+    "test": "node --test tests/*.test.mjs",
+    "gerar": "node cli.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "5.3.1",
+    "@fontsource-variable/source-serif-4": "5.3.2",
+    "docx": "9.16.2",
+    "lucide": "1.91.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "fflate": "0.8.2"
+  }
+}

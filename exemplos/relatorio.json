@@ -1,0 +1,16 @@
+{
+  "tipo": "relatorio",
+  "titulo": "Mapeamento de nascentes urbanas",
+  "subtitulo": "Protocolo de observação em campo",
+  "autores": "Marina Oliveira",
+  "instituicao": "Universidade do Vale Verde",
+  "curso": "Engenharia Ambiental",
+  "orientador": "Rafael Santos",
+  "cidade": "Salvador",
+  "ano": "2026",
+  "natureza": "Relatório técnico apresentado ao curso de Engenharia Ambiental como proposta de atividade de campo.",
+  "resumo": "Este exemplo didático apresenta um procedimento para registrar as condições de acesso a nascentes em uma área urbana. O objetivo é permitir que duas equipes descrevam o mesmo local de maneira comparável em visitas sucessivas. A proposta organiza a coleta em três etapas. Primeiro, a equipe identifica os pontos de observação em um mapa e prepara uma ficha para cada local. Durante a visita, registra a data, a presença de vegetação, as condições do entorno e as limitações de acesso. Ao final, um segundo observador confere as anotações e indica quais informações precisam de nova verificação. A ficha distingue a ausência de uma característica da impossibilidade de observá-la. Essa distinção permite selecionar pontos para novas visitas e documentar as razões para a exclusão de um registro. O protocolo ainda depende de aplicação em campo para avaliar a clareza das instruções e a concordância entre os observadores. Os nomes usados neste modelo são fictícios.",
+  "palavrasChave": "nascentes; observação em campo; mapeamento urbano",
+  "corpo": "# Introdução\n\nEntre uma visita e outra, a vegetação pode impedir a visão de uma nascente. Como registrar a mudança sem concluir que a água deixou de aflorar? Este protocolo propõe uma ficha para distinguir o que a equipe observou daquilo que permaneceu fora de seu alcance.\n\n# Procedimento de campo\n\n## Preparação da visita\n\nA equipe deve escolher um ponto de observação acessível e atribuir a ele um código permanente. A ficha de cada visita deve incluir esse código, a data e a posição de quem observou a nascente.\n\n## Preenchimento da ficha\n\nO Quadro 1 mostra como registrar uma observação incompleta. As situações servem apenas de exemplo.\n\nQuadro 1 – Opções de registro da vegetação\n| Situação | Registro |\n| Vegetação visível | Presente |\n| Área visível sem vegetação | Ausente |\n| Vista obstruída | Não observado |\nFonte: elaboração própria.\n\n# Considerações finais\n\nO próximo passo é testar a ficha com duas equipes no mesmo local. Nos casos em que as respostas divergirem, os observadores devem descrever o que motivou a escolha para orientar uma revisão das instruções.",
+  "referencias": "[Inclua aqui as referências que consultou para preparar o seu trabalho.]"
+}
